@@ -1,5 +1,8 @@
+# Issues
+Please use issues only for specific feature requests or bug reports.
+
 # Contributing
-Since this is an open source Gem, you're free to fork it. If you'd like a change made, please issue a pull request. If you'd like to contribute regularly, please contact the @jlberglund.
+Since this is an open source Gem, you're free to fork it. If you'd like a change made, please issue a pull request. If you'd like to contribute regularly, please contact @jlberglund.
 
 ## Guidelines
 To contribute to the project, please follow these guidelines:
