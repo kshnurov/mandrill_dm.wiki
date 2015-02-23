@@ -9,7 +9,7 @@ To contribute to the project, please follow these guidelines:
 
 * Discuss any major changes with other contributors before committing
 * An issue or request must have at least two +1s from contributors
-* Use this Git workflow: http://www.joslynesser.com/blog/archives/2010/09/06/git-workflow-for-small-teams/
+* Branch development of features and fixes off of master
 * Before merging development to master, all tests (specs) must pass
 
 ## Contributors
