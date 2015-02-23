@@ -10,8 +10,8 @@ To contribute to the project, please follow these guidelines:
 * Discuss any major changes with other contributors before committing
 * An issue or request must have at least two +1s from contributors
 * Branch development of features and fixes off of master
-* Before merging development to master, all tests (specs) must pass
+* Before merging development to master, all tests (specs) must pass and branch must be rebased to latest master
 
 ## Contributors
 @jlberglund owns this repo, while contributors include:
-...
+* @spovich
