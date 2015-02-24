@@ -11,6 +11,7 @@ To contribute to the project, please follow these guidelines:
 * An issue or request must have at least two +1s from contributors
 * Branch development of features and fixes off of master
 * Before merging development to master, all tests (specs) must pass and branch must be rebased to latest master
+* Use [Semantic Versioning](http://semver.org/)
 
 ## Contributors
 @jlberglund owns this repo, while contributors include:
