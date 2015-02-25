@@ -1,5 +1,5 @@
 # Issues
-Please use issues only for specific feature requests or bug reports.
+Please use [Github issues](https://github.com/jlberglund/mandrill_dm/issues) only for specific feature requests or bug reports.
 
 # Wiki Pages
 * [[Capturing Mandrill Response]] - How to access the Mandrill response from sending an email.
