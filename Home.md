@@ -1,6 +1,9 @@
 # Issues
 Please use issues only for specific feature requests or bug reports.
 
+# Help Using the Gem
+* [[Capturing Mandrill Response]] - How to access the Mandrill response from sending an email.
+
 # Contributing
 Since this is an open source Gem, you're free to fork it. If you'd like a change made, please issue a pull request. If you'd like to contribute regularly, please contact @jlberglund.
 
