@@ -11,7 +11,7 @@ module MailFieldMonkeyPatch
 end
 
 module Mail
-  class OptionalField
+  class Field
     prepend MailFieldMonkeyPatch
   end
 end
