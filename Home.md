@@ -3,6 +3,7 @@ Please use [Github issues](https://github.com/jlberglund/mandrill_dm/issues) onl
 
 # Wiki Pages
 * [[Capturing Mandrill Response]] - How to access the Mandrill response from sending an email.
+* [[Rails 3 (Mail 2.5) support]]
 
 # Contributing
 Since this is an open source Gem, you're free to fork it. If you'd like a change made, please issue a pull request. If you'd like to contribute regularly, please contact @jlberglund.
@@ -20,5 +21,5 @@ To contribute to the project, please follow these guidelines:
   * Branch must be rebased to latest master
 
 ## Contributors
-@jlberglund owns this repo, while contributors include:
-* @spovich
+@spovich owns this repo, while contributors include:
+* @kshnurov
